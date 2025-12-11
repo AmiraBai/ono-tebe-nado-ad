@@ -1,11 +1,16 @@
-/* место для вашего кода */
+.underline-link {
+    color: #000;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
 .header {
     display: grid;
-    grid-template-columns: 1fr min-content 1fr;
     align-items: center;
-    padding: 94.79px 52.52px 95.19px 50px;
+    grid-template-columns: 1fr min-content 1fr;
     box-sizing: border-box;
     height: 293px;
+    padding: 92px 50px 96px;
 }
 
 .header__logo {
